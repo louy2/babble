@@ -24,5 +24,7 @@ pub mod learn;
 pub mod rewrites;
 pub mod sexp;
 pub mod simple_lang;
+pub mod js_op;
+pub mod js_parser;
 pub mod teachable;
 pub mod util;
